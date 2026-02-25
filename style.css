@@ -1,0 +1,71 @@
+@import url(https://fonts.googleapis.com/css?family=Playfair:regular&display=swap);
+
+* {
+    box-sizing: border-box;
+}
+
+p, h2 {
+    margin: 0;
+}
+
+.container {
+    max-width: 1280px;
+    padding: 24px;
+    margin: 0 auto;
+}
+
+.title {
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 18px;
+    color: #3C3C3B;
+}
+
+.block {
+    display: flex;
+    gap: 40px;
+    border-radius: 16px;
+    border: .8px solid #000000;
+    overflow: hidden;
+    width: 100%;
+}
+
+.image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.block__text {
+    padding: 20px 0;
+}
+
+.text {
+    font-family: "Playfair", sans-serif;
+    font-size: 14px;
+} 
+
+.text:not(:last-child) {
+    margin-bottom: 14px;
+}
+
+.text_blue {
+	color: #050FD2;
+}
+
+@media (max-width: 768px) {
+
+    .title {
+        font-size: 36px;
+    }
+
+    .block {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .block__text {
+        padding: 0 12px 12px 12px;
+    }
+}
